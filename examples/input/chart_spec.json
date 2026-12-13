@@ -1,0 +1,20 @@
+{
+  "chart_type": "bar_grouped",
+  "title": "分组柱状图（示例，非正式案例）",
+  "category_col": "Group",
+  "category_order": ["Vehicle", "Low", "Mid", "High"],
+  "series": [
+    {"id": "ctrl", "label": "对照组", "value_col": "Ctrl", "order": 0,
+     "error": {"column": "SE_Ctrl", "meaning": "sem", "note": "材料注明 mean±SEM"}},
+    {"id": "drug", "label": "给药组", "value_col": "Drug", "order": 1,
+     "error": {"column": "SE_Drug", "meaning": "sem", "note": "材料注明 mean±SEM"}}
+  ],
+  "x": {"label": "分组"},
+  "y": {"label": "相对表达量", "unit": "a.u.", "unit_multiplier": 1.0, "scale": "linear"},
+  "significance": [
+    {"label": "*", "between": ["Low", "High"], "source": "材料注明 P<0.05（示意）"}
+  ],
+  "style": {"width_px": 1600, "height_px": 1000, "dpi": 300},
+  "table_ref": "data.csv",
+  "source_note": "合成示例：含零值/负值/空值/乱序系列，仅用于接口演示"
+}
